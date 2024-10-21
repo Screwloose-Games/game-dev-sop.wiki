@@ -1,5 +1,21 @@
 # Handling Merge Conflicts
 
+## Handling merge commits with binary files
+
+Example binary files: `.png`, `.aseprite`, `.wav`, `.mp3`, `.ogg`
+You must handle this manually in software that can handle these specific binary files.
+
+For `.png` files, you can use an image editing tool.
+For an `.aseprite` file, you can use Aseprite.
+For `.wav`, `.mp3`, and `.ogg` files, you can use an audio editing tool such as audacity.
+
+When you have a merge conflict with a binary file, you will see a message like this:
+
+```text
+CONFLICT (content): Merge conflict in project/locations/outdoors/art/flower.png
+Automatic merge failed; fix conflicts and then commit the result.
+```
+
 ## Handling merge conflicts in Scene Files (.tscn)
 
 .tscn files are text files, so conflicts will show up in a merge conflict resolution tool. The tool will allow you to resolve the conflict as TEXT.
