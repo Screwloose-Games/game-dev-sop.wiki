@@ -22,7 +22,7 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 <span style="color: red;">Do not attempt to resolve the conflict by editing the .tscn file directly. It is "possible" to do so, but it is very common to make mistakes and introduce bugs into the scene file that make it totally unusable or overwrite changes that were made by other developers.</span>
 
-![alt text](/media/image-4.png)
+![alt text](./image-4.png)
 
 These .tscn files are generated as the result of working in the Godot GUI. Use the Godot GUI to resolve the conflict.
 
